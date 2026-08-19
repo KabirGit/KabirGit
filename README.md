@@ -16,9 +16,10 @@
 
 ## About Me
 
-Final-year Computer Science student with hands-on experience building end-to-end ML systems — from data ingestion and feature engineering to model deployment and BI dashboards. I work across the full data stack: wrangling messy real-world data, training and evaluating models, and making results accessible to non-technical stakeholders.
+AI Engineer who builds and ships end-to-end intelligent systems ,from NLP pipelines, emotion classification, RAG, and FAISS-based retrieval to production full-stack applications deployed with Docker, Vercel, and Render. Experienced across Python/ML, data engineering, analytics, and MERN development, with hands-on work in Hugging Face, XGBoost, Power BI, and cloud platforms.
 
-Focused on roles in **Data Science**, **Data Engineering**, and **Data Analytics**. Currently open to full-time opportunities from **May 2026**.
+Co-author of a peer-reviewed paper on context-aware emotion recognition. Currently open to full-time **AI/ML Engineer**, **Data Science**, and **Data Engineering** opportunities.
+
 
 ---
 
