@@ -28,15 +28,15 @@ Focused on roles in **Data Science**, **Data Engineering**, and **Data Analytics
 <tr>
 <td width="50%">
 
-### 📦 Freight Forecasting & Anomaly Detection
-> **XGBoost · Isolation Forest · SHAP · Streamlit · Power BI**
+### 🧠 MindShift AI
+> **RAG · FAISS · Emotion Detection · SQLite · Streamlit · Python**
 
-- ~27% MAE reduction over baseline via lag-based & route-level feature engineering
-- Boosted anomaly recall **64% → 83%** with Isolation Forest + statistical thresholding
-- SHAP explainability surfaced key cost drivers for stakeholders
-- Real-time Streamlit dashboard reduced manual analysis effort by ~60%
+- Local-first AI journaling platform with semantic + emotion + recency-based memory retrieval
+- Emotion detection and deterministic analytics uncover patterns, habits, triggers, and personal growth
+- FAISS vector memory + SQLite structured storage power contextual and explainable insights
+- Single-LLM-call architecture generates empathetic reflections while keeping core intelligence local
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/KabirGit/-Inventory-Analytics-ML-Intelligence-System)
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/KabirGit/Mind_Shift_AI)
 
 </td>
 <td width="50%">
@@ -68,16 +68,17 @@ Focused on roles in **Data Science**, **Data Engineering**, and **Data Analytics
 
 </td>
 <td width="50%">
+  
+### 📦 Freight Forecasting & Anomaly Detection
+> **XGBoost · Isolation Forest · SHAP · Streamlit · Power BI**
 
-### 🧠 Emotion-Aware RAG Chatbot
-> **RAG · LangChain · Emotion Detection · Python**
+- ~27% MAE reduction over baseline via lag-based & route-level feature engineering
+- Boosted anomaly recall **64% → 83%** with Isolation Forest + statistical thresholding
+- SHAP explainability surfaced key cost drivers for stakeholders
+- Real-time Streamlit dashboard reduced manual analysis effort by ~60%
 
-- AI journaling assistant with hybrid memory: semantic + emotion + recency retrieval
-- Emotion detection layer personalizes LLM responses dynamically
-- RAG architecture for context-grounded, accurate response generation
-- Modular design built for extensibility
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/KabirGit/-Inventory-Analytics-ML-Intelligence-System)
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/KabirGit/Emotion_Aware_RAG_Chatbot_For_Mental_Health)
 
 </td>
 </tr>
